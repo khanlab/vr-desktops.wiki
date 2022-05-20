@@ -21,6 +21,9 @@ you can do so right away with your Robarts account.
 Scripts accessible to all users can be found under `C:/Shared` on the respective machines. This includes the 
 programs required to run the VR and to access Graham. To run scripts, you can double-click on the `.bat` file
 
+### ViveVR
+The folder found at `C:/Shared/ViveVR` contains shortcuts to the programs needed to run the VR system.
+
 ### Graham
 
 To access Graham on the shared machines, the following open source apps, which are a minimal port of SSHFS, are used:
