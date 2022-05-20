@@ -3,12 +3,12 @@
 There are currently 2 HTC Vive Pro 2 VR headsets, both set up to connect to the respective computers wirelessly. For each setup, there should be the following:
 
 * 1 x Vive Pro VR headset
-* 2 x Vive Wands
+* 2 x Vive Wands (to turn on, hold the menu button)
 * 1 x Lucent Trans battery pack
 * 2 x Base Trackers
 * 1 x Wireless Tracker (attached to monitor)
 
-The wireless headset runs off of the battery pack, and which needs to be connected via the USB cable (can be found attached to the wireless adapter at all times). Similarly, the wands are also battery powered. If they are low on battery, please connect to the Desktop (USB cables are plugged into the front) to charge.
+The wireless headset runs off of the battery pack, and which needs to be connected via the USB cable (can be found attached to the wireless adapter at all times). Similarly, the wands are also battery powered. If they are low on battery, please connect to the Desktop (USB cables are plugged into the front) to charge. 
 
 ## Use
 
