@@ -1,7 +1,7 @@
 The machine(s) are on the `ROBARTS` domain and can be accessed by using your Robarts login and password.
 _Currently, the desktops are only available to connect via wifi and a few extra steps are needed._
 
-## First Time
+## Logging on
 
 If this is the first time you are logging onto the machine, you will have to first connect to the local
 account to enable the wifi, before you can connect with your Robarts account. 
@@ -16,3 +16,20 @@ where `<X>` is the machine number you are trying to logon to.
 
 Once you have logged in once, your account information will be cached in the computer. The next time you login,
 you can do so right away with your Robarts account.
+
+## Common Scripts and Shortcuts
+Scripts accessible to all users can be found under `C:/Shared` on the respective machines. This includes the 
+programs required to run the VR and to access Graham. To run scripts, you can double-click on the `.bat` file
+
+### Graham
+
+To access Graham on the shared machines, the following open source apps, which are a minimal port of SSHFS, are used:
+
+1. WinSFP: https://github.com/winfsp/winfsp 
+1. SSHFS-Win: https://github.com/winfsp/sshfs-win
+
+In `C:/Shared/Graham`, you will find 2 scripts that are meant to mimic the shell scripts on CBS:
+* `graham.bat` - Mounts the home directory of the user (asks for Graham login and password) to `Z:`
+* `graham_umount.bat` - Unmounts the Graham mount
+
+_Note: A command prompt window currently remains open even after the directory has been mounted_
